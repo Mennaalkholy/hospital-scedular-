@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Model training artifacts (keep model files, ignore training logs)
+catboost_info/
+*.tsv
+*.json
+!models/*.pkl
+
+# Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.tsv
+
+# Data files (optional - uncomment if you don't want to commit data)
+# *.xlsx
+# *.csv
+# *.xls
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+.dockerignore
+
+# Kubernetes (optional - uncomment if you don't want to commit k8s files)
+# *.yaml
+# !requirements.yaml
+
